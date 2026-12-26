@@ -1,0 +1,4 @@
+[
+  { "do": "hide", "section": "prices" },
+  { "do": "link", "link": "more", "to": "#studio" }
+]

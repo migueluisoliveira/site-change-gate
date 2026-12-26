@@ -1,0 +1,13 @@
+[
+  { "do": "move", "section": "studio", "after": "welcome" },
+  {
+    "do": "add",
+    "after": "prices",
+    "title": { "en": "Gift cards", "pt": "Cartões-presente", "es": "Tarjetas regalo" },
+    "text": {
+      "en": "Give four evenings at the wheel. Valid for 12 months.",
+      "pt": "Ofereça quatro noites na roda. Válido por 12 meses.",
+      "es": "Regala cuatro tardes en el torno. Válida durante 12 meses."
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "address": "https://mossbank.example",
+  "pages": { "en": "en.html", "pt": "pt.html", "es": "es.html" },
+  "fixed": ["welcome"],
+  "keep": {
+    "booking": "https://book.example/mossbank",
+    "privacy": { "en": "/privacy", "pt": "/pt/privacidade", "es": "/es/privacidad" }
+  }
+}
