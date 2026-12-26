@@ -1,0 +1,25 @@
+{
+  "name": "site-change-gate",
+  "version": "0.1.0",
+  "description": "A gate for changes to a small website in several languages: a short list of allowed changes, checks that compare every language before and after, and a way back that always works.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "site-change-gate": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "parse5": "^8.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
